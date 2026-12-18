@@ -1,10 +1,26 @@
 /* Remove box-shadow on Agy Hub composer card (default & focus-within) */
-body[data-agy-theme] .surface-composer > .surface-composer-card,
-body[data-agy-theme] .surface-composer:focus-within > .surface-composer-card {
+html body[data-agy-theme] .surface-composer > .surface-composer-card,
+html body[data-agy-theme] .surface-composer:focus-within > .surface-composer-card {
   box-shadow: none !important;
 }
 
 /* Hide canvas inside agentSidePanelInputBox (id contains a literal dot) */
 #antigravity\.agentSidePanelInputBox canvas {
   opacity: 0 !important;
+}
+
+/* Remove focus-visible / focus-within outline (higher specificity than compiled_tailwind.css !important rule) */
+html body[data-agy-theme]
+  :is(
+    button,
+    input,
+    select,
+    textarea,
+    a,
+    summary,
+    [tabindex]
+  ):focus-visible:not(.no-focus-ring),
+html body[data-agy-theme] .focus-within-ring:focus-within:not(.no-focus-ring) {
+  outline: none !important;
+  outline-offset: 0 !important;
 }
