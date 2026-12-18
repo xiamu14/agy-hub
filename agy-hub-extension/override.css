@@ -1,0 +1,10 @@
+/* Remove box-shadow on Agy Hub composer card (default & focus-within) */
+body[data-agy-theme] .surface-composer > .surface-composer-card,
+body[data-agy-theme] .surface-composer:focus-within > .surface-composer-card {
+  box-shadow: none !important;
+}
+
+/* Hide canvas inside agentSidePanelInputBox (id contains a literal dot) */
+#antigravity\.agentSidePanelInputBox canvas {
+  opacity: 0 !important;
+}

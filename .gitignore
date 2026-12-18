@@ -1,0 +1,4 @@
+.agy-*.pid
+.agy-*.log
+.DS_Store
+node_modules/
